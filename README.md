@@ -35,9 +35,15 @@ Run the synchronizer locally from the repository root:
 powershell -File tools/sync-letterboxd.ps1
 ```
 
-The command rewrites `assets/data/film-diary.json` and the lightweight homepage feed at `assets/data/latest-letterboxd.json`. It is safe to run repeatedly: recent RSS items are matched by their Letterboxd ID or by film, year, and watched date. RSS-only entries are preserved until a newer CSV export incorporates them.
+The command rewrites `assets/data/film-diary.json` and the latest reviews at `assets/data/latest-letterboxd.json`. It is safe to run repeatedly: recent RSS items are matched by their Letterboxd ID or by film, year, and watched date. RSS-only entries are preserved until a newer CSV export incorporates them.
 
-The `Sync Letterboxd reviews` GitHub Action runs every day and can also be started manually from the Actions tab. On GitHub, where the private CSV is absent, the script uses the committed normalized diary as its baseline and merges RSS changes into it. It commits only when the generated diary changes. Letterboxd RSS does not expose tags, so periodically replace `local-data/reviews.csv` with a fresh Letterboxd export, run the script, and publish the regenerated JSON to reconcile viewing sources, star categories, older edits, and deletions.
+The homepage uses `_data/letterboxd_latest_watch.json` for the most recently watched film in the RSS feed, even if it has no review. Its poster comes from Letterboxd unless you upload a JPG at `assets/images/letterboxd/<tmdbId>.jpg`. Find the film's `tmdbId` in the latest-watch JSON (for example, `32047.jpg` for *Prince of the City*). No sync is needed to pick up the uploaded image; the next site build uses it automatically.
+
+The `Sync Letterboxd reviews` GitHub Action runs every day and can also be started manually from the Actions tab. On GitHub, where the private CSV is absent, the script uses the committed normalized diary as its baseline and merges RSS changes into it. It commits when the generated Letterboxd data changes. Letterboxd RSS does not expose tags, so periodically replace `local-data/reviews.csv` with a fresh Letterboxd export, run the script, and publish the regenerated JSON to reconcile viewing sources, star categories, older edits, and deletions.
+
+## Goodreads homepage card
+
+To change the current book, upload its cover to `assets/images/books/` and update the image path, dimensions, book title, and author in the Goodreads card in [the home page](index.md).
 
 ## Repository checks
 

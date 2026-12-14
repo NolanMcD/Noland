@@ -18,9 +18,9 @@
 .running-mileage__caption strong { font-variant-numeric: tabular-nums; }
 .running-mileage__status, .running-mileage__updated { margin-top: .25rem; color: var(--site-muted); font-size: .75rem; }
 
-/* The photo replaces the Strava shortcut; the other destinations stay together. */
-.running-home { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, minmax(0, 230px)); align-items: center; gap: 1.25rem; }
-.running-home .home-shortcuts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* Two rows of feature cards, with the social destinations grouped as navigation. */
+.running-home { display: grid; grid-template-columns: repeat(3, minmax(0, 230px)); justify-content: center; align-items: start; gap: 1.25rem; }
+.home-shortcuts { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: inherit; }
 .home-expedition { margin: 0; min-width: 0; border: 1px solid var(--site-line); border-radius: 7px; overflow: hidden; background: var(--site-surface); }
 .home-screenplays { width: 100%; max-width: 230px; justify-self: center; }
 .home-expedition__link { display: block; color: var(--site-ink); text-decoration: none; }
@@ -28,14 +28,22 @@
 .home-expedition__photos { display: block; position: relative; aspect-ratio: 1086 / 1448; overflow: hidden; }
 .home-expedition__photos img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .home-screenplays .home-expedition__photos img { object-fit: contain; }
-.home-expedition__second { opacity: 0; }
-.home-expedition.is-second .home-expedition__second { opacity: 1; }
+.home-shortcut-art { display: grid; place-items: center; color: #fff4ed; background: var(--shortcut-art); }
+.home-shortcut-movies { --shortcut-art: #172a30; }
+.home-shortcut-books { --shortcut-art: #332822; }
+.home-shortcut-art img { object-fit: contain; }
+.home-shortcut-crossword { --shortcut-art: linear-gradient(155deg, #493775, #a13964 55%, #bb6242); }
+.home-shortcut-writing { --shortcut-art: linear-gradient(155deg, #432851, #78546e); }
+.home-shortcut-code { --shortcut-art: linear-gradient(155deg, #15212a, #30576a); }
+.home-shortcut-icon { display: block; width: 56%; max-width: 105px; }
+.home-shortcut-icon svg { display: block; width: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.home-shortcuts .home-expedition__link:hover .home-expedition__caption strong { text-decoration: underline; }
 .home-expedition__caption { display: block; padding: .75rem; font-size: .8rem; line-height: 1.5; }
 .home-expedition__caption > span { display: block; color: var(--site-muted); font-size: .75rem; }
 .home-expedition__caption strong { display: block; }
-@media (max-width: 850px) {
+@media (max-width: 650px) {
   .running-home { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .running-home .home-shortcuts { grid-column: 1 / -1; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .home-shortcuts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .running-home .running-mileage, .home-expedition { max-width: 360px; width: 100%; justify-self: center; }
 }
 @media (max-width: 600px) {

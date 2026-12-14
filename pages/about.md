@@ -10,6 +10,10 @@ My interests sit at the intersection of **coding, movies, sports, and exploratio
 
 This site—**Noland**—is primarily my home for movie reviews: a record of what I watch, what I notice, and what stays with me. It also holds project notes, screenplays, and progress on a few ambitious long-term goals. Expect film writing alongside reproducible code, maps, charts, and occasional dispatches from the road or water.
 
+<figure class="about-paddle">
+  <img src="{{ '/assets/images/circumnavigation/miami-paddle.webp' | relative_url }}" alt="Nolan holding his paddleboard in the water with the Miami skyline behind him" width="1024" height="768">
+</figure>
+
 ## Elsewhere
 
 For my professional background, see <a href="{{ '/resumes/' | relative_url }}">my resumes</a>. You can also browse <a href="{{ '/blog/' | relative_url }}">my writing</a> or <a href="{{ '/projects/' | relative_url }}">my projects</a>.

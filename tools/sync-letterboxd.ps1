@@ -5,7 +5,8 @@ param(
     [string]$DistributionOutputPath = "assets/data/rating-distribution.json",
     [string]$RatingsCsvPath = "local-data/ratings.csv",
     [string]$FeedUrl = "https://letterboxd.com/nolanmcd/rss/",
-    [switch]$SkipFeed
+    [switch]$SkipFeed,
+    [string]$LatestWatchOutputPath = "_data/letterboxd_latest_watch.json"
 )
 
 $ErrorActionPreference = "Stop"
@@ -160,6 +161,30 @@ if ($hasCsv -and (Test-Path -LiteralPath $resolvedOutput)) {
 
 if (-not $SkipFeed) {
     [xml]$feed = (Invoke-WebRequest -Uri $FeedUrl -UseBasicParsing).Content
+    # Diary logs without a review or rating still count as watches. Ignore
+    # other feed events and break same-day ties by the time the log was posted.
+    $latestWatch = $feed.rss.channel.item | Where-Object {
+        (Get-NodeText $_ "watchedDate") -match '^\d{4}-\d{2}-\d{2}$' -and
+        (Get-NodeText $_ "filmTitle") -and (Get-NodeText $_ "link") -match '^https://letterboxd\.com/'
+    } | Sort-Object @{ Expression = { Get-NodeText $_ "watchedDate" }; Descending = $true },
+        @{ Expression = { [DateTimeOffset]::Parse((Get-NodeText $_ "pubDate")) }; Descending = $true } |
+        Select-Object -First 1
+
+    if ($latestWatch) {
+        $description = Get-NodeText $latestWatch "description"
+        $poster = [regex]::Match($description, '<img\b[^>]*\ssrc=["''](https://a\.ltrbxd\.com/[^"'']+)["'']', 'IgnoreCase')
+        $watchData = [ordered]@{
+            title = Repair-Mojibake (Get-NodeText $latestWatch "filmTitle")
+            watchedDate = Get-NodeText $latestWatch "watchedDate"
+            url = Get-NodeText $latestWatch "link"
+            tmdbId = Get-NodeText $latestWatch "movieId"
+            poster = [Net.WebUtility]::HtmlDecode($poster.Groups[1].Value)
+        }
+        $watchPath = Resolve-RepositoryPath $LatestWatchOutputPath
+        $watchJson = ConvertTo-Json -InputObject $watchData
+        [IO.File]::WriteAllText($watchPath, $watchJson + "`n", [Text.UTF8Encoding]::new($false))
+    }
+
     foreach ($item in @($feed.rss.channel.item)) {
         $filmTitle = Get-NodeText $item "filmTitle"
         $ratingText = Get-NodeText $item "memberRating"

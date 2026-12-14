@@ -480,37 +480,20 @@ html[data-theme="dark"] .archive-project { --archive-accent: #84d0d9; }
 .feed-rating { margin: .2rem 0; color: #d49a18; font-size: .78rem; letter-spacing: .04em; }
 .feed-activity-stats { margin: .55rem 0 0; color: #9d3712; font-size: .72rem; font-weight: 800; }
 .feed-loading { padding: 1rem 0; color: $muted; font-size: .82rem; }
-/* Compact homepage shortcuts: five columns at every width. */
+/* Homepage feature heading and social menu. */
 .home-compact.feed-hero { margin: 1rem 0 2rem; }
 .home-compact .feed-heading { display: block; margin-bottom: 1rem; padding: 0; color: $ink; background: none; box-shadow: none; border-radius: 0; }
 .home-compact .feed-heading h1 { margin: .25rem 0 0; color: $ink; font-size: 2.2rem; line-height: 1.1; letter-spacing: -.035em; }
 .home-compact .feed-heading .eyebrow { color: $teal; font-size: .65rem; margin-bottom: .3rem; }
-.home-shortcuts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .6rem; }
-.home-shortcut { --shortcut-accent: #086c78; box-sizing: border-box; display: flex; min-width: 0; min-height: 88px; padding: .8rem .25rem; border: 1px solid $line; border-radius: 7px; align-items: center; justify-content: center; gap: .4rem; flex-direction: column; color: $ink; background: var(--site-surface, white); text-decoration: none; }
-.home-shortcut:visited { color: $ink; }
-.home-shortcut:hover { color: $ink; background: $cream; border-color: var(--shortcut-accent); text-decoration: none; }
-.home-shortcut:focus-visible { outline: 3px solid var(--shortcut-accent); outline-offset: 3px; }
-.home-shortcut-paddle { --shortcut-accent: #376b53; }
-.home-shortcut-crossword { --shortcut-accent: #775726; }
-.home-shortcut-code { --shortcut-accent: #a32620; }
-.home-shortcut-writing { --shortcut-accent: #6c4d78; }
-.home-shortcut-icon { display: block; width: 36px; height: 36px; color: var(--shortcut-accent); }
-.home-shortcut-icon svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.home-shortcut-label { color: $ink; font-size: .72rem; font-weight: 600; line-height: 1.25; text-align: center; overflow-wrap: anywhere; }
 .home-social-menu { position: relative; min-width: 0; }
-.home-social-menu > summary { height: 100%; cursor: pointer; list-style: none; }
+.home-social-menu > summary { height: 100%; box-sizing: border-box; cursor: pointer; list-style: none; }
 .home-social-menu > summary::-webkit-details-marker { display: none; }
-.home-social-menu[open] > summary { border-color: var(--shortcut-accent); }
+.about-paddle { max-width: 640px; margin: 1.5rem 0; }
+.about-paddle img { display: block; width: 100%; height: auto; border-radius: 7px; }
 .home-social-links { position: absolute; top: calc(100% + .4rem); right: 0; z-index: 10; width: 150px; padding: .35rem; border: 1px solid $line; border-radius: 7px; background: var(--site-surface, white); box-shadow: 0 6px 18px rgba(42,31,25,.12); }
 .home-social-links a { display: block; padding: .65rem .8rem; border-radius: 4px; color: $ink; font-size: .85rem; }
 .home-social-links a:hover { background: $cream; }
 .home-social-links a:focus-visible { outline: 3px solid $teal; outline-offset: -3px; }
-@media (max-width: 600px) {
-  .home-shortcuts { gap: .3rem; }
-  .home-shortcut { min-height: 76px; padding: .55rem .15rem; }
-  .home-shortcut-icon { width: 30px; height: 30px; }
-  .home-shortcut-label { font-size: .62rem; }
-}
 .feed-footer-link { display: block; margin-top: auto; padding-top: .8rem; border-top: 1px solid #eee8df; color: var(--feed-color); font-size: .8rem; font-weight: 800; text-decoration: none; }
 .split-heading { display: flex; align-items: end; justify-content: space-between; gap: 1rem; }
 .review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
