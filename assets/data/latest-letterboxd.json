@@ -1,5 +1,30 @@
 [
     {
+        "id":  "rss:letterboxd-review-1628072768",
+        "syncId":  "letterboxd-review-1628072768",
+        "title":  "Prince of the City",
+        "year":  1981,
+        "rating":  4,
+        "review":  "I loved that slow jazz score.",
+        "wordCount":  6,
+        "publishedDate":  "2026-12-13",
+        "watchedDate":  "2026-12-12",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/prince-of-the-city/",
+        "tmdbId":  "32047",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1623659818",
         "syncId":  "letterboxd-review-1623659818",
         "title":  "Before Midnight",
@@ -112,31 +137,6 @@
         "rewatch":  false,
         "url":  "https://letterboxd.com/nolanmcd/film/union-county-2026/",
         "tmdbId":  "1482938",
-        "tags":  [
-
-                 ],
-        "viewingSources":  [
-
-                           ],
-        "awardTags":  [
-
-                      ],
-        "awardTagsReliable":  false,
-        "origin":  "rss"
-    },
-    {
-        "id":  "rss:letterboxd-review-1619527804",
-        "syncId":  "letterboxd-review-1619527804",
-        "title":  "Wicker",
-        "year":  2026,
-        "rating":  4,
-        "review":  "When I learned that the characters names are just their occupation I knew this was cinema.",
-        "wordCount":  16,
-        "publishedDate":  "2026-12-07",
-        "watchedDate":  "2026-12-07",
-        "rewatch":  false,
-        "url":  "https://letterboxd.com/nolanmcd/film/wicker/",
-        "tmdbId":  "1195803",
         "tags":  [
 
                  ],
