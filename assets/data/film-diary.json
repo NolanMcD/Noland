@@ -1,5 +1,30 @@
 [
     {
+        "id":  "rss:letterboxd-review-1632798113",
+        "syncId":  "letterboxd-review-1632798113",
+        "title":  "Dune: Part Three",
+        "year":  2026,
+        "rating":  3,
+        "review":  "I like that sexy walk that Anya Taylor Joy does the entire movie. It’s on par with the rest of the trilogy technically, especially the sci fi elements. The story is just a little messy for me, and from what I know, in the books, the story only gets crazier, so this is probably a good stopping point. It does, however, excite me for the new James Bond.",
+        "wordCount":  68,
+        "publishedDate":  "2026-12-16",
+        "watchedDate":  "2026-12-15",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/dune-part-three/",
+        "tmdbId":  "1170608",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1628072768",
         "syncId":  "letterboxd-review-1628072768",
         "title":  "Prince of the City",
