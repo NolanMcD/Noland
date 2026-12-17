@@ -8,8 +8,8 @@ description: Nolan McDermott's latest movie reviews, writing, adventures, and pe
   <header class="feed-heading">
     <div><p class="eyebrow">My digital life</p><h1 id="feed-heading">Noland.</h1></div>
   </header>
-  <div class="running-home">
-  <nav class="home-shortcuts" aria-label="My digital life">
+  <nav class="running-home" aria-label="My digital life">
+  <div class="home-shortcuts">
     {% assign latest_watch = site.data.letterboxd_latest_watch %}
     {% assign poster_url = latest_watch.poster %}
     {% if latest_watch.tmdbId and latest_watch.tmdbId != '' %}
@@ -52,7 +52,7 @@ description: Nolan McDermott's latest movie reviews, writing, adventures, and pe
       <span class="home-expedition__photos home-shortcut-art"><span class="home-shortcut-icon" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><rect x="6" y="10" width="52" height="42" rx="4"/><path d="M6 21h52M13 16h1M19 16h1M25 16h1m-3 13-7 7 7 7m20-14 7 7-7 7m-7-17-6 20"/></svg></span></span>
       <span class="home-expedition__caption"><span>Code</span><strong>GitHub <span aria-hidden="true">&rarr;</span></strong></span>
     </a>
-  </nav>
+  </div>
   {% include running-mileage.html %}
   <figure class="home-expedition">
     <a class="home-expedition__link" href="{{ '/projects/florida-keys/' | relative_url }}" aria-label="Explore Circumnavigating the Florida Keys">
@@ -70,7 +70,7 @@ description: Nolan McDermott's latest movie reviews, writing, adventures, and pe
       <span class="home-expedition__caption"><span>From the page</span><strong>Screenplays <span aria-hidden="true">&rarr;</span></strong></span>
     </a>
   </figure>
-  </div>
+  </nav>
 </section>
 
 <script src="{{ '/assets/js/home-feed.js' | relative_url }}" defer></script>

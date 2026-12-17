@@ -18,11 +18,11 @@
 .running-mileage__caption strong { font-variant-numeric: tabular-nums; }
 .running-mileage__status, .running-mileage__updated { margin-top: .25rem; color: var(--site-muted); font-size: .75rem; }
 
-/* Two rows of feature cards, with the social destinations grouped as navigation. */
-.running-home { display: grid; grid-template-columns: repeat(3, minmax(0, 230px)); justify-content: center; align-items: start; gap: 1.25rem; }
-.home-shortcuts { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: inherit; }
+/* All eight features share the same columns and image proportions. */
+.running-home { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.home-shortcuts { display: contents; }
+.running-home .running-mileage { box-sizing: border-box; }
 .home-expedition { margin: 0; min-width: 0; border: 1px solid var(--site-line); border-radius: 7px; overflow: hidden; background: var(--site-surface); }
-.home-screenplays { width: 100%; max-width: 230px; justify-self: center; }
 .home-expedition__link { display: block; color: var(--site-ink); text-decoration: none; }
 .home-expedition__link:focus-visible { outline: 3px solid var(--site-ink); outline-offset: -3px; }
 .home-expedition__photos { display: block; position: relative; aspect-ratio: 1086 / 1448; overflow: hidden; }
@@ -42,11 +42,8 @@
 .home-expedition__caption > span { display: block; color: var(--site-muted); font-size: .75rem; }
 .home-expedition__caption strong { display: block; }
 @media (max-width: 650px) {
-  .running-home { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .home-shortcuts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .running-home .running-mileage, .home-expedition { max-width: 360px; width: 100%; justify-self: center; }
+  .running-home { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
 }
 @media (max-width: 600px) {
-  .running-home { gap: .75rem; align-items: start; }
   .home-expedition__caption, .running-mileage__caption { padding: .6rem; }
 }
