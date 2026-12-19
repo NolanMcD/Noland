@@ -81,6 +81,10 @@ description: Nolan McDermott's latest movie reviews, writing, adventures, and pe
   <div class="section-heading split-heading"><h2 id="home-projects-heading">Latest writing &amp; projects</h2><a class="text-link" href="{{ '/projects/' | relative_url }}">All writing &amp; projects &rarr;</a></div>
   <div class="archive-stream home-work-feed">{% include work-feed.html compact=true limit=3 %}</div>
 </section>
+<dialog id="dart-dialog" aria-labelledby="dart-title">
+  <form method="dialog"><button aria-label="Close game">×</button></form>
+  {% include darts.html %}
+</dialog>
 
 <section class="section review-section" id="latest-reviews" aria-labelledby="reviews-heading">
   <div class="section-heading split-heading">

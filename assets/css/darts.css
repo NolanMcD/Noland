@@ -1,0 +1,45 @@
+﻿#dart-dialog, #darts {
+  box-sizing: border-box;
+  background: #082f32;
+  color: #fff4d9;
+  border-radius: 20px;
+  width: min(94vw, 510px);
+  max-width: 100%;
+  margin: auto;
+  padding: 0;
+  border: none;
+}
+#dart-dialog::backdrop { background: #07151dd9; }
+#dart-dialog form { position: absolute; right: 14px; top: 12px; }
+#dart-dialog form button, #dart-reset {
+  background: #ffdf99; color: #082f32; border: 0; border-radius: 24px;
+  padding: 7px 14px; font: bold 16px system-ui; cursor: pointer;
+}
+#darts { padding: 18px; text-align: center; font: 15px/1.4 system-ui; }
+#darts h2 { margin: 0; color: inherit; font: bold 28px Georgia; }
+#darts p { margin: 8px auto; color: inherit; font: inherit; }
+.dart-stats { display: flex; align-items: center; justify-content: space-between; font-weight: bold; }
+#dart-score { font-size: 24px; color: #ffdf99; }
+#dart-board {
+  position: relative; display: block; width: min(100%, 54dvh); aspect-ratio: 1;
+  border: none; padding: 0; margin: 10px auto; border-radius: 50%;
+  background-size: cover; background-position: center;
+  box-shadow: 0 5px 16px #0008; touch-action: none; cursor: crosshair;
+  user-select: none; -webkit-touch-callout: none;
+}
+#dart-aim, .dart-hit {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 16px; height: 16px; border-radius: 50%; border: 2px solid cyan;
+  box-shadow: 0 0 0 1px black, inset 0 0 0 1px black; pointer-events: none;
+}
+.dart-hit { width: 8px; height: 8px; background: #ffcf51; border-color: white; }
+.dart-hit::after {
+  content: ""; position: absolute; bottom: 50%; left: 50%; width: 18px; height: 54px;
+  transform-origin: bottom; transform: translateX(-50%) rotate(38deg);
+  background: linear-gradient(#44eaff 36%, #fff 36% 65%, #eca535 65% 89%, silver 89%);
+  clip-path: polygon(0 0,100% 0,100% 25%,56% 38%,56% 64%,67% 65%,67% 89%,50% 100%,33% 89%,33% 65%,44% 64%,44% 38%,0 25%);
+}
+.dart-power { position: relative; height: 12px; margin: 16px 4px; border-radius: 8px;
+  background: linear-gradient(to right,#ca6249,#efb659 55%,#28cd80 55% 65%,#efb659 65%,#ca6249); }
+.dart-power i { position: absolute; left: 0; top: -5px; width: 4px; height: 22px; background: white; box-shadow: 0 0 3px black; }
+#darts small { display: block; margin-top: 8px; }

@@ -1,5 +1,12 @@
 [
   {
+    "title": "Three Darts",
+    "url": "/projects/three-darts/",
+    "summary": "Take three throws at my custom Stand-up Maths dartboard. Hold to build power, then release in the green.",
+    "tags": ["project", "game"],
+    "labels": ["Play now", "Darts", "Stand-up Maths"]
+  },
+  {
     "title": "30 Days of Coffee",
     "url": "/projects/coffee-tasting/",
     "summary": "A beginner's coffee tasting experiment, from a first mocha to straight espresso, with a five-star diary for finding your morning order.",

@@ -1,0 +1,13 @@
+﻿<link rel="stylesheet" href="{{ '/assets/css/darts.css' | relative_url }}">
+<section id="darts" data-url="{{ '/projects/three-darts/' | relative_url }}">
+  <h2 id="dart-title">Three Darts</h2>
+  <p>Press where you’re aiming. Hold for power and release in the green. Too little lands low, too much flies high.</p>
+  <div class="dart-stats"><span id="dart-turn">Dart 1 / 3</span><strong id="dart-score">0 pts</strong><span id="dart-best">Best 0</span></div>
+  <button id="dart-board" aria-label="Dartboard. Arrow keys aim, hold and release Space to throw." style="background-image:url('{{ '/assets/images/three-darts.png' | relative_url }}')">
+    <span id="dart-aim"></span>
+  </button>
+  <div class="dart-power"><i></i></div>
+  <div class="dart-stats"><span id="dart-result" role="status">Aim for triple 20!</span><button id="dart-reset">New round</button></div>
+  <small>Inner ring ×3 · Outer ring ×2 · Bull 25 / 50</small>
+</section>
+<script defer src="{{ '/assets/js/darts.js' | relative_url }}"></script>
