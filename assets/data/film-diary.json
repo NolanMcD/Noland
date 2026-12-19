@@ -1,5 +1,30 @@
 [
     {
+        "id":  "rss:letterboxd-review-1638871658",
+        "syncId":  "letterboxd-review-1638871658",
+        "title":  "The Marvels",
+        "year":  2023,
+        "rating":  2,
+        "review":  "the swapping places thing was coolish. The cats and singing wore a little thin",
+        "wordCount":  14,
+        "publishedDate":  "2026-12-19",
+        "watchedDate":  "2026-12-19",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/the-marvels/",
+        "tmdbId":  "609681",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1636136095",
         "syncId":  "letterboxd-review-1636136095",
         "title":  "Avengers: Doomsday",
