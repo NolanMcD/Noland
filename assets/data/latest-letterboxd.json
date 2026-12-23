@@ -1,5 +1,55 @@
 [
     {
+        "id":  "rss:letterboxd-watch-1648012868",
+        "syncId":  "letterboxd-watch-1648012868",
+        "title":  "A Few Good Men",
+        "year":  1992,
+        "rating":  5,
+        "review":  "Watched on Tuesday December 22, 2026.",
+        "wordCount":  6,
+        "publishedDate":  "2026-12-23",
+        "watchedDate":  "2026-12-22",
+        "rewatch":  true,
+        "url":  "https://letterboxd.com/nolanmcd/film/a-few-good-men/3/",
+        "tmdbId":  "881",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
+        "id":  "rss:letterboxd-review-1647648336",
+        "syncId":  "letterboxd-review-1647648336",
+        "title":  "The Rivals of Amziah King",
+        "year":  2025,
+        "rating":  3,
+        "review":  "I liked the bee heist but I felt like the pacing was a little strange and maybe it was a little mean spirited as well",
+        "wordCount":  25,
+        "publishedDate":  "2026-12-23",
+        "watchedDate":  "2026-12-22",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/the-rivals-of-amziah-king/",
+        "tmdbId":  "1124142",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1645664492",
         "syncId":  "letterboxd-review-1645664492",
         "title":  "War of the Worlds",
@@ -87,56 +137,6 @@
         "rewatch":  false,
         "url":  "https://letterboxd.com/nolanmcd/film/dave-made-a-maze/",
         "tmdbId":  "433941",
-        "tags":  [
-
-                 ],
-        "viewingSources":  [
-
-                           ],
-        "awardTags":  [
-
-                      ],
-        "awardTagsReliable":  false,
-        "origin":  "rss"
-    },
-    {
-        "id":  "rss:letterboxd-review-1632798113",
-        "syncId":  "letterboxd-review-1632798113",
-        "title":  "Dune: Part Three",
-        "year":  2026,
-        "rating":  3,
-        "review":  "I like that sexy walk that Anya Taylor Joy does the entire movie. It’s on par with the rest of the trilogy technically, especially the sci fi elements. The story is just a little messy for me, and from what I know, in the books, the story only gets crazier, so this is probably a good stopping point. It does, however, excite me for the new James Bond.",
-        "wordCount":  68,
-        "publishedDate":  "2026-12-16",
-        "watchedDate":  "2026-12-15",
-        "rewatch":  false,
-        "url":  "https://letterboxd.com/nolanmcd/film/dune-part-three/",
-        "tmdbId":  "1170608",
-        "tags":  [
-
-                 ],
-        "viewingSources":  [
-
-                           ],
-        "awardTags":  [
-
-                      ],
-        "awardTagsReliable":  false,
-        "origin":  "rss"
-    },
-    {
-        "id":  "rss:letterboxd-review-1628072768",
-        "syncId":  "letterboxd-review-1628072768",
-        "title":  "Prince of the City",
-        "year":  1981,
-        "rating":  4,
-        "review":  "I loved that slow jazz score.",
-        "wordCount":  6,
-        "publishedDate":  "2026-12-13",
-        "watchedDate":  "2026-12-12",
-        "rewatch":  false,
-        "url":  "https://letterboxd.com/nolanmcd/film/prince-of-the-city/",
-        "tmdbId":  "32047",
         "tags":  [
 
                  ],
