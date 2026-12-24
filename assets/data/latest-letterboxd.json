@@ -1,5 +1,30 @@
 [
     {
+        "id":  "rss:letterboxd-review-1649543202",
+        "syncId":  "letterboxd-review-1649543202",
+        "title":  "The Lost Boys",
+        "year":  1987,
+        "rating":  3,
+        "review":  "Saw the broadway musical",
+        "wordCount":  4,
+        "publishedDate":  "2026-12-24",
+        "watchedDate":  "2026-12-23",
+        "rewatch":  true,
+        "url":  "https://letterboxd.com/nolanmcd/film/the-lost-boys/1/",
+        "tmdbId":  "1547",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-watch-1648012868",
         "syncId":  "letterboxd-watch-1648012868",
         "title":  "A Few Good Men",
@@ -112,31 +137,6 @@
         "rewatch":  false,
         "url":  "https://letterboxd.com/nolanmcd/film/avengers-doomsday/",
         "tmdbId":  "1003596",
-        "tags":  [
-
-                 ],
-        "viewingSources":  [
-
-                           ],
-        "awardTags":  [
-
-                      ],
-        "awardTagsReliable":  false,
-        "origin":  "rss"
-    },
-    {
-        "id":  "rss:letterboxd-review-1634763824",
-        "syncId":  "letterboxd-review-1634763824",
-        "title":  "Dave Made a Maze",
-        "year":  2017,
-        "rating":  2,
-        "review":  "I see what they were going for but I didn’t like it. Too repetitive and nonsensical for me.",
-        "wordCount":  18,
-        "publishedDate":  "2026-12-17",
-        "watchedDate":  "2026-12-16",
-        "rewatch":  false,
-        "url":  "https://letterboxd.com/nolanmcd/film/dave-made-a-maze/",
-        "tmdbId":  "433941",
         "tags":  [
 
                  ],
