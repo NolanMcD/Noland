@@ -1,12 +1,12 @@
 {
-  "report_date": "2026-12-28",
-  "generated_at": "2026-12-28T21:35:55.349394+00:00",
-  "publication_time": "Dec 28, 2026 · 4:35 PM EST",
-  "title": "Miami, December 28 — Sunny",
-  "summary": "This Afternoon: 73°F. Sunny. Wind 7 mph N. Rain chance: 0%.",
-  "url": "/miami-weather/2026-12-28/",
-  "image": "/assets/weather/2026-12-28/213555-77d51208/satellite-2126-062852b9d9.jpg",
+  "report_date": "2026-12-29",
+  "generated_at": "2026-12-29T20:14:20.374856+00:00",
+  "publication_time": "Dec 29, 2026 · 3:14 PM EST",
+  "title": "Miami, December 29 — Partly Sunny",
+  "summary": "This Afternoon: 64°F. Partly Sunny. Wind 8 mph NW. Rain chance: 1%.",
+  "url": "/miami-weather/2026-12-29/",
+  "image": "/assets/weather/2026-12-29/201420-f91a9844/satellite-2006-9f5fa72168.jpg",
   "image_alt": "Latest archived NOAA satellite frame",
   "manual_preview": false,
-  "partial": false
+  "partial": true
 }
