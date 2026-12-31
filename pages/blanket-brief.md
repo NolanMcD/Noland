@@ -5,152 +5,68 @@ permalink: /projects/nfl-big-data-bowl/brief/
 description: "What sustained coverage proximity measures, where it fails, and why combine-to-coverage prediction remains unproven."
 ---
 
-{% assign b = site.data.blanket_expanded %}
-{% assign v = site.data.blanket_validation %}
+# Blanket: Can combine drills tell us who stays close?
 
-# Blanket: what does staying close actually measure?
+**Nolan McDermott · NFL Big Data Bowl 2027 · Submitted December 31, 2026**
 
-**Nolan McDermott · NFL Big Data Bowl 2027 · October 22, 2026**
+[Explore the interactive analysis](/projects/nfl-big-data-bowl/) · [Reproduction notebook](https://github.com/NolanMcD/Noland/blob/main/notebooks/blanket-reproduction.ipynb)
 
-Can movement through combine defensive-back drills identify cornerbacks who sustain
-tight coverage in NFL games? I investigate this through **Blanket**: a proposed
-man-coverage assignment with time-weighted average receiver–defender separation
-strictly below one yard, from snap through throw. Exactly one yard does not qualify.
+At the throw, 279 cornerback–receiver pairs were less than a yard apart. Only **nine** had averaged less than a yard apart since the snap. If a scout wants a corner who can stay close through a break, a freeze-frame at release leaves out most of the story.
 
-**Finding:** the current study does not establish useful combine-to-coverage
-prediction. Starting alignment changes the interpretation of separation, receiver
-assignments remain inferred, and a promising W-drill feature is sensitive to how
-movement direction is measured. The contribution is an auditable test of the
-proposal, with a practical way to choose contrasting coverage clips for review.
+I tested whether a corner’s ability to regain speed after a turn at the combine helps predict sustained proximity in NFL man coverage. **The strongest lead was reacceleration in the 45° backpedal transition.** It reduced prediction error by 0.037 yards using pre-draft inputs. Once I included how far the corner lined up from the receiver in NFL games, the gain was just 0.002 yards. Both estimates are compatible with worse predictions.
 
-[Full analysis and interactive explorer]({{ '/projects/nfl-big-data-bowl/' | relative_url }}) ·
-[Reproduction notebook](https://github.com/NolanMcD/NolanMcD.github.io/blob/main/notebooks/blanket-reproduction.ipynb) ·
-[Methods and review protocol](https://github.com/NolanMcD/NolanMcD.github.io/blob/main/docs/blanket.md)
+My recommendation: use the tracking to pick contrasting clips for a coverage meeting. Don’t move a prospect up the board on these results.
 
-## Measure the assignment before evaluating the player
+## Two ways to finish tight
 
-The study joins combine and NFL records by player ID and draft year. It includes
-regular-season passing plays from 2023–2025 with CB/SLOT_CB alignment, team man
-coverage, an individual MAN assignment, and no nullified play. Three defensive-back
-drills provide prototype features for all 60 combine CBs; 43 have measured pairs.
+I call a rep a **Blanket** if the time-weighted mean distance between the corner and the same proposed receiver is strictly below one yard from snap through throw. I measure straight-line distance at synchronized timestamps, integrate with the trapezoidal rule and divide by duration. A defender can briefly lose ground and still qualify.
 
-Of {{ b.candidate_reps }} candidate reps, {{ b.screened_reps }} survive tracking and
-pairing checks. The procedure selects the nearest observed route runner within
-five yards at snap, requires a one-yard advantage over a second observed runner
-when present, freezes receiver identity, and rejects collisions across measured
-CBs. It requires synchronized snap and throw endpoints, at least one second of
-coverage, 90% of expected 10 Hz observations, finite positions, and no gap above
-0.2 seconds. Missing tracking is excluded, not scored as failed coverage.
+<img src="/assets/images/blanket/coverage-context.png" alt="Nine pairs were tight by both measures, 270 only at the throw, four only on average and 591 by neither." style="max-width:100%;height:auto">
 
-The denominator is measured, eligible pairs. Trapezoidal integration of simultaneous
-Euclidean distance, divided by elapsed time, yields average separation. There are
-{{ b.provisional_blankets }} provisional Blankets ({{ b.blanket_rate | times: 100 | round: 2 }}%).
-A brief gap above one yard can coexist with a qualifying average.
+*Figure 1. Starting distance changes what a low average means. Ten of 13 Blankets began under two yards apart; none began three to five yards apart.*
 
-The critical limitation is incomplete opponent tracking: {{ b.single_observed_runner_reps }}
-pairs have only one observed route runner at snap. The true assignment may be
-untracked. The five-yard screen also limits off-man representation. These results
-describe selected measured pairs, not all coverage or all prospects. Game distances
-assume yards; current-year dictionary confirmation is still pending.
+The four average-only cases are the ones I’d watch first. Did the receiver separate on the final break? None finished two full yards away, so calling these blown coverages would overstate the evidence. Next, pull throw-only cases that started at least three yards apart. Did the corner close deliberately from depth, or did the route come back toward him? Compare both groups with reps tight by both measures.
 
-## Average proximity adds temporal context, not demonstrated defensive value
+The notebook builds a repeatable 12-clip queue, four per group. Verify the assignment on film before interpreting the gap, then compare leverage, route and timing. A corner protecting against a vertical release may be doing his job by conceding space. Removing just the first half-second raises the qualifying count from 13 to 63. That sensitivity is why I keep the full window visible.
 
-<figure>
-<img src="{{ '/assets/images/blanket/coverage-context.png' | relative_url }}" width="1600" height="800" style="max-width:100%;height:auto" alt="Nine pairings are tight by average and at throw, four only by average, 270 only at throw, and 591 by neither; starting-cushion strata show different rates.">
-<figcaption>Figure 1. Average and throw-time tightness answer different questions. Counts are descriptive and assignments are inferred.</figcaption>
-</figure>
+## Who was actually measured?
 
-Of 279 pairs under one yard at throw, 270 do not qualify as Blankets. Four
-provisional Blankets finish at least one yard apart; none finishes at least two
-yards apart. A large late-gap failure is therefore possible mathematically but
-not observed among these positives. Removing the first 0.5 seconds changes the
-under-one-yard count from 13 to 63; this is a sensitivity comparison, not a revised
-Blanket definition.
+I linked combine records to players by NFL ID and draft year, then followed those IDs into 2023–25 regular-season games. I required corner or slot-corner alignment, team and individual man labels, and a completion, incompletion or interception on a non-nullified play.
 
-Ten of the 13 positives start under two yards away. None starts three to five
-yards away. This cannot establish cushion's causal effect, but it shows why a
-low average cannot be interpreted without the starting responsibility.
+Of 4,777 candidate reps, 1,859 had no tracked route runner at the snap and 1,966 had none within five yards. I froze the nearest observed runner at the snap, required a one-yard lead over the next candidate when present, and rejected duplicate claims across measured corners. I required both endpoints, at least one second, at least 90% of expected 10 Hz samples and no gap over 0.2 seconds.
 
-**Football application:** select contrasting reps for a coverage meeting. A private,
-fixed-seed 12-case shortlist includes four average-only tight reps, four throw-only
-tight reps starting at least three yards away, and four tight by both measures.
-First confirm responsibility from independent evidence. Then ask whether cushion
-explains the disagreement and whether the gap opened or closed late. The tool
-prioritizes film questions; target suppression, player grades, and coaching benefit
-have not been established.
+That left **874 inferred pairs across 43 corners**, with 13 provisional Blankets (1.49%). Missing reps are excluded, not failures. On 516 retained reps only one runner was visible at the snap. An untracked receiver could be the actual assignment. The distance screen also underrepresents off-man coverage. This is a selected sample, not a league rate.
 
-## Establish the simple baseline
+## What a scout could know on draft day
 
-All comparisons below hold out one entire CB, use the same 26 players with at least
-ten measured reps, and score player-average separation with equal player weight.
-Imputation and standardization use training players only; ridge penalty is fixed
-at one. The constant comparator uses the training-player median, appropriate to
-absolute-error scoring.
+With just 13 positives, I modeled each corner’s continuous mean separation rather than a rare binary event. I held out one entire corner at a time among the 26 with at least ten reps. Each corner counted equally. Ridge regression used a fixed penalty of one, with median imputation and scaling fitted only on training players.
 
-<table>
-<caption>Table 1. Retrospective leave-one-player-out MAE in yards; lower is better. These are fixed diagnostic comparators, not a model-selection contest.</caption>
-<thead><tr><th>Inputs</th><th>MAE</th><th>Available before NFL play?</th></tr></thead>
-<tbody>{% for comparison in v.baselines.comparisons %}<tr><td>{{ comparison.name }}</td><td>{{ comparison.mae | round: 3 }}</td><td>{% if forloop.index <= 2 %}No held-out NFL context used{% else %}Uses observed NFL cushion{% endif %}</td></tr>{% endfor %}</tbody>
-</table>
+I used combine sensor tracking to find the largest moving direction change over approximately 0.4 seconds after three-frame smoothing. Around that turn I measured minimum speed, speed lost per second into the turn and speed regained per second out of it, using flanks extending 0.6 seconds either side of center. I took each player’s median across attempts and added one trait at a time to height, weight and forty time.
 
-Starting cushion alone yields about 0.245 yards MAE, versus 0.358 for the training
-median and 0.356 for conventional combine measurements. Adding those conventional
-measurements to cushion yields about 0.251. The contextual analysis is therefore
-strongly influenced by information observed in NFL play. It is not a deployable
-pre-draft forecast, and these retrospective comparisons have no untouched final
-cohort or independent assignment truth.
+**Table 1. Held-out mean absolute error in yards, without NFL inputs.** Lower is better. Predicting the training median scored 0.358; height, weight and forty alone scored 0.356.
 
-## Validate the movement before interpreting the prediction
+| Drill | Turn speed | Braking | Reacceleration |
+|---|---:|---:|---:|
+| W drill | 0.380 | 0.394 | 0.351 |
+| 90° backpedal break | 0.358 | 0.373 | 0.379 |
+| 45° backpedal transition | 0.346 | 0.350 | 0.319 |
 
-The drill detector selects the largest moving heading change over 0.4 seconds,
-with 0.6 seconds of observed data on either side. Three-frame smoothing reduces
-noise. Speed at the turn, braking, and reacceleration are aggregated by player
-median across attempts. These are operational windows, not validated biomechanical
-phases or reaction times. Combine speed remains in source units.
+Four of nine additions reduced error. For the largest reduction, the middle 95% of 2,000 paired player-error resamples ran from −0.038 to +0.113 yards of improvement. These resamples keep predictions fixed. They do not capture refitting uncertainty, dependence between folds, assignment error or the advantage of looking at nine results. The workload screen itself requires NFL experience. This is a retrospective comparison, not a prospective draft test.
 
-<figure>
-<img src="{{ '/assets/images/blanket/phase-sensitivity.png' | relative_url }}" width="1600" height="1040" style="max-width:100%;height:auto" alt="W-drill features are more sensitive than backpedal features; coordinate-derived heading gives W reacceleration rank correlation 0.63.">
-<figcaption>Figure 2. Player-rank sensitivity to smoothing, time windows, and coordinate-derived heading. Agreement does not establish phase accuracy.</figcaption>
-</figure>
+## What changes when we know the alignment?
 
-An elapsed-time implementation reproduces the published detector on this sample.
-Six one-setting perturbations and coordinate-derived heading test robustness
-without using coverage outcomes to choose settings. With coordinate-derived heading,
-16 of 61 W-drill centers shift more than 0.2 seconds, and player reacceleration
-rankings correlate only 0.633 with the original version. The same sensor system
-supplies both signals, so this is geometric agreement, not independent validation.
-Entry speed, turn angle, and intended phase still require confirmation.
+Mean NFL starting cushion alone scored 0.245 yards. Adding the conventional combine inputs yielded 0.251. Cushion is part of the trajectory being predicted, so this is a diagnostic comparison, not information a scout has before the draft.
 
-<figure>
-<img src="{{ '/assets/images/blanket/held-out-models.png' | relative_url }}" width="1600" height="960" style="max-width:100%;height:auto" alt="All nine original sensor-feature comparisons, with error-resampling ranges; no convincing predictive improvement.">
-<figcaption>Figure 3. Original sensor comparisons remain unchanged; all nine are shown.</figcaption>
-</figure>
+<img src="/assets/images/blanket/held-out-models.png" alt="Changes in held-out error for all nine traits after accounting for NFL cushion and conventional combine inputs." style="max-width:100%;height:auto">
 
-Adding W-drill reacceleration to the context baseline reduces MAE from about 0.251
-to 0.232 yards. Its 95% error-resampling range for improvement is −0.026 to 0.065
-yards, including worsening. These 2,000 paired resamples keep predictions fixed;
-they omit full training uncertainty, overlapping-fold dependence, multiple
-comparisons, and assignment error. The small apparent gain is insufficient to
-establish translation of a combine trait to coverage skill.
+*Figure 2. With cushion included, 45° reacceleration moves error from 0.251 to 0.249 yards. W-drill reacceleration now shows the largest gain, to 0.232, but its improvement range crosses zero (−0.026 to +0.065).*
 
-## What is trustworthy now, and what would change the conclusion?
+Would I trust even the ordering of players on that W-drill trait? Recomputing direction from coordinates shifted 16 of 61 detected turns by more than 0.2 seconds. Player reacceleration ranks correlated only 0.633 with the original ranks.
 
-The arithmetic, eligibility checks, denominator reconciliation, and measured
-sensitivity are reproducible. Independent receiver assignments and physical
-drill-phase identity are not verified. The ZIP contains nine CSVs, no video, and
-no explicit assigned-receiver ID. The review workflow freezes 80 outcome-masked
-random pairs, separately includes every positive, and prepares 18 random drill
-attempts for independent source annotation. All remain pending. Tracking-only
-visual review must not be substituted for that evidence.
+<img src="/assets/images/blanket/phase-sensitivity.png" alt="Rank agreement across changes to smoothing, timing and direction measurement for each drill and trait." style="max-width:100%;height:auto">
 
-Evidence needed next is specific: source-backed receiver responsibilities,
-independently annotated drill boundaries, comparable entry-speed/turn-angle tasks,
-route and receiver context, and genuinely new evaluation data. A new split of
-already inspected outcomes would not restore an untouched test set.
+*Figure 3. Agreement between two signals from the same tracking system measures stability, not whether the detector found the intended football movement.*
 
-Blanket currently supplies a transparent description of sustained proximity and
-a clip-selection question. Whether that description improves player evaluation
-beyond simpler measurements remains an open empirical question.
+Before using this for scouting, I’d independently chart receiver responsibilities and drill turns, match entry speed and turn angle to comparable route breaks, and test on a new cohort. For now, Blanket gives a coach a specific question to take to film: **did the defender stay close, close late, or give up space late—and was that what the coverage called for?**
 
-*Data: NFL / Next Gen Stats, via the [official competition](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027).
-This is a research brief and reproduction package, not a claim of completed Kaggle submission or verified player rankings.*
+Data: NFL / Next Gen Stats, [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data). The accompanying notebook reproduces the comparisons and figures.

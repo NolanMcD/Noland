@@ -25,12 +25,12 @@ def make_notebook():
     cell('markdown', '''
         # Blanket: reproduce the measurement and baseline audit
 
-        Nolan McDermott · NFL Big Data Bowl 2027 · October 22, 2026
+        Nolan McDermott · NFL Big Data Bowl 2027 · December 30, 2026
 
         **Question:** do combine defensive-back movement traits translate to sustained
         man-coverage proximity? Current evidence does not establish predictive value.
         This notebook reproduces the cohort, nine historical sensor comparisons,
-        measurement sensitivity, four simple baselines, and aggregate figures.
+        nine combine-only comparisons, measurement sensitivity, four simple baselines, and aggregate figures.
 
         [Research brief](https://noland.blog/projects/nfl-big-data-bowl/brief/)
         · [Methods](https://github.com/NolanMcD/NolanMcD.github.io/blob/main/docs/blanket.md)
@@ -59,6 +59,7 @@ def make_notebook():
         import shutil
         import subprocess
         import sys
+        import tempfile
         import zipfile
 
         DATA_PATH = None  # Set to your ZIP or extracted CSV folder if auto-discovery is ambiguous.
@@ -75,8 +76,11 @@ def make_notebook():
                 raise RuntimeError('Attach one official dataset or set DATA_PATH explicitly.')
             DATA_PATH = matches[0]
         DATA_PATH = Path(DATA_PATH).expanduser().resolve()
-        default_work = (Path('/kaggle/working/blanket-reproduction') if Path('/kaggle').exists()
-                        else (repository or Path.cwd()) / 'local-data/big-data-bowl/notebook-run')
+        default_work = (repository or Path.cwd()) / 'local-data/big-data-bowl/notebook-run'
+        if Path('/kaggle').exists():
+            private_root = Path('/kaggle/temp')
+            private_root.mkdir(exist_ok=True)
+            default_work = Path(tempfile.mkdtemp(prefix='blanket-', dir=private_root))
         WORK = Path(os.environ.get('BLANKET_NOTEBOOK_WORKDIR', str(default_work))).resolve()
         (WORK / 'tools').mkdir(parents=True, exist_ok=True)
         (WORK / '_data').mkdir(exist_ok=True)
@@ -119,7 +123,9 @@ def make_notebook():
             if missing:
                 raise FileNotFoundError('Missing official CSV files: ' + ', '.join(missing))
             # Rebuild from the supplied folder; do not silently reuse a stale ZIP.
-            with zipfile.ZipFile(archive, 'w', compression=zipfile.ZIP_STORED, allowZip64=True) as handle:
+            if archive.exists():
+                raise RuntimeError('Choose a fresh WORK directory for extracted input.')
+            with zipfile.ZipFile(archive, 'x', compression=zipfile.ZIP_STORED, allowZip64=True) as handle:
                 for name in required:
                     handle.write(DATA_PATH / name, 'nfl-big-data-bowl-2027/' + name)
         elif DATA_PATH.is_file():
@@ -178,6 +184,35 @@ def make_notebook():
         print('Independent phase review:', audit['phases']['annotation_review']['status'])
         print('Film-meeting shortlist:', audit['application']['meeting_shortlist'], 'private examples')
     ''')
+    cell('markdown', '''
+        ## Could a scout use these inputs before the draft?
+
+        Repeat each comparison without NFL cushion. Only height, weight and forty
+        time enter the baseline. The outcome and workload screen still depend on
+        NFL play. This is a retrospective sensitivity check, not a new test set.
+        Positive improvement means lower held-out absolute error.
+    ''')
+    cell('code', '''
+        import runpy
+        analysis = runpy.run_path(str(WORK / 'tools/expand-blanket.py'))
+        folder = analysis['OUT']
+        players = pd.read_csv(folder / 'players.csv')
+        attempts = pd.read_csv(folder / 'drill-attempt-features.csv')
+        traits = ['turn_speed', 'braking_loss', 'reacceleration']
+        rows = []
+        for drill, label in analysis['DRILLS'].items():
+            medians = attempts.loc[attempts.drill == drill].groupby('nfl_id')[traits].median()
+            joined = players.join(medians, on='nfl_id', validate='one_to_one')
+            eligible = joined.loc[joined.reps >= 10]
+            assert not eligible[traits].isna().any().any()
+            for trait in traits:
+                result = analysis['compare_model'](joined, trait, use_cushion=False)
+                assert result['players'] == len(eligible)
+                rows.append(dict(drill=label, feature=trait, **result))
+        combine_only = pd.DataFrame(rows)
+        print(combine_only[['drill', 'feature', 'players', 'baseline_mae', 'augmented_mae',
+                            'mae_improvement', 'improvement_95']].to_string(index=False))
+    ''')
     cell('code', '''
         figures = [WORK / 'assets/images/blanket' / name for name in
                    ['coverage-context.png', 'phase-sensitivity.png', 'held-out-models.png']]
@@ -191,20 +226,22 @@ def make_notebook():
                 display(Image(filename=str(path)))
     ''')
     cell('markdown', '''
-        ## Interpretation and submission status
+        ## Interpretation
 
-        This reproduces a retrospective exploratory analysis, not a validated
+        The largest combine-only gain (45-degree transition reacceleration) falls
+        from 0.037 to 0.002 yards when NFL cushion enters both models. Neither
+        comparison rules out worse predictions. This is not a validated
         prospect forecast. The original sensor comparisons are preserved. Four
         simple comparators clarify their interpretation; no sensor model or penalty
-        was tuned in this audit. Receiver assignments, physical phases, current-year
-        units, route/receiver adjustment, and genuinely new evaluation data remain
+        was tuned in this audit. Receiver assignments, physical phases,
+        route/receiver adjustment, and genuinely new evaluation data remain
         unresolved. Missing film labels are not evidence of incorrect assignments.
 
         Raw tracking, player identities, caches, local review packets, and annotations
         remain in the working directory; publish only intended aggregate findings.
-        The source notebook intentionally has no saved outputs. Execute it with the
-        official data to inspect the figures and tables. A GitHub notebook is not an
-        attached public Kaggle notebook: that separate competition step is pending.
+        On Kaggle the default scratch path is outside the published output folder.
+        The [data dictionary](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data)
+        specifies positions in yards and speed in yards per second.
 
         Data attribution: NFL / Next Gen Stats, via
         [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027).

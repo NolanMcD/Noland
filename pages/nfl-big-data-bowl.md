@@ -3,9 +3,9 @@ layout: landing
 title: "Blanket: From Combine to Coverage"
 permalink: /projects/nfl-big-data-bowl/
 description: "An expanded NFL Big Data Bowl study of W-drill and backpedal movement, man coverage, and the proposed Blanket stat."
-project_date: 2026-10-22
+project_date: 2026-12-31
 project_label: NFL Big Data Bowl 2027
-project_summary: Measuring coverage across 43 cornerbacks, auditing drill-phase sensitivity, and preparing independent assignment reviews.
+project_summary: Can combine drills predict tight man coverage? My NFL Big Data Bowl submission tests nine movement traits against 874 inferred matchups.
 ---
 
 {% assign b = site.data.blanket_expanded %}
@@ -15,10 +15,10 @@ project_summary: Measuring coverage across 43 cornerbacks, auditing drill-phase 
 <div class="blanket-project">
   <section class="blanket-hero" aria-labelledby="blanket-title">
     <div>
-      <p class="blanket-eyebrow">NFL Big Data Bowl 2027 <span>Expanded study · {{ b.updated }}</span></p>
+      <p class="blanket-eyebrow">NFL Big Data Bowl 2027 <span>Submitted · December 31, 2026</span></p>
       <h1 id="blanket-title">From drills.<br>To tight coverage.</h1>
       <p class="blanket-lede">Can change of direction at the combine tell us who stays close on Sundays? I'm exploring W-drill and backpedal movement across a larger cornerback sample, with a new stat: <strong>Blanket.</strong></p>
-      <div class="blanket-actions"><a class="blanket-button" href="{{ '/projects/nfl-big-data-bowl/brief/' | relative_url }}">Read the research brief ↗</a><a href="#blanket-lab">Explore the results</a><a href="https://github.com/NolanMcD/NolanMcD.github.io/blob/main/notebooks/blanket-reproduction.ipynb">Reproduction notebook</a></div>
+      <div class="blanket-actions"><a class="blanket-button" href="{{ '/projects/nfl-big-data-bowl/brief/' | relative_url }}">Read the submission ↗</a><a href="#blanket-lab">Explore the results</a><a href="https://github.com/NolanMcD/Noland/blob/main/notebooks/blanket-reproduction.ipynb">Reproduction notebook</a></div>
     </div>
     <div class="blanket-definition">
       <p class="blanket-eyebrow">Introducing</p><h2>Blanket</h2>
@@ -38,7 +38,7 @@ project_summary: Measuring coverage across 43 cornerbacks, auditing drill-phase 
     <p class="blanket-eyebrow">Measurement audit · {{ v.updated }}</p>
     <h2 id="blanket-takeaway-title">Close on average. Tight at the throw. Different questions.</h2>
     <p><strong>Blanket measures sustained proximity to a proposed receiver, not a verified coverage win.</strong> In this sample, {{ v.application.throw_tight_only_flags }} pairings finish under one yard but do not qualify as Blankets. {{ v.application.average_tight_only_flags }} qualify as Blankets but finish at least one yard apart. Starting cushion and the correct receiver assignment are essential to interpreting either number.</p>
-    <p>The new audit tests measurement sensitivity and prepares independent review. It does not establish that combine traits predict coverage: the original nine model comparisons remain unchanged and inconclusive.</p>
+    <p>Across nine tests using only pre-draft inputs, reacceleration in the 45° transition drill showed the largest reduction in prediction error: 0.037 yards. With NFL starting cushion included, the reduction fell to 0.002 yards. Neither result rules out worse predictions. <a href="/projects/nfl-big-data-bowl/brief/">See all nine pre-draft comparisons.</a></p>
     <div class="blanket-actions"><a href="#blanket-assignment-audit">Assignment evidence</a><a href="#blanket-phase-audit">Movement evidence</a><a href="#blanket-football-use">Football application</a></div>
   </section>
   <section class="blanket-section" aria-labelledby="blanket-expansion-title">
@@ -122,8 +122,8 @@ project_summary: Measuring coverage across 43 cornerbacks, auditing drill-phase 
     <details><summary>Expanded sensor-feature definitions</summary><p>Smooth speed with a centered three-frame median and direction with a three-frame circular mean. Find the largest 0.4-second heading change while moving at speed ≥1, leaving 0.6 seconds of observed data on each side. Turn speed is the minimum smoothed speed within ±0.2 seconds. Braking is speed lost from the earlier speed maximum to that minimum, divided by elapsed time. Reacceleration is the corresponding rise to the later maximum. Both flanks end 0.6 seconds from the selected center. Aggregate attempts by median. Combine speed and acceleration retain source units until the field dictionary is confirmed; standardized model comparisons do not require a speed-unit conversion.</p></details>
     <p class="blanket-caption">Assignments remain unverified with film. The 5-yard filter favors tighter starting alignments. Results describe this screened sample, not all NFL coverage or all draft prospects. No player rankings are published.</p>
   </section>
-  <section class="blanket-next"><div><p class="blanket-eyebrow">Next in the notebook</p><h2>Review the evidence.<br>Then revisit prediction.</h2><p>The assignment and drill-phase packets are prepared. Independent source annotations and current-year unit confirmation remain pending. The next analysis should use validated responsibilities and comparable movement phases before reconsidering a combine-to-coverage forecast.</p></div><a class="blanket-button" href="https://github.com/NolanMcD/NolanMcD.github.io/blob/main/docs/blanket.md">Reproduce the analysis ↗</a></section>
-  <footer class="blanket-footer"><p>Research by Nolan McDermott. Data: NFL / Next Gen Stats, <a href="https://www.kaggle.com/competitions/nfl-big-data-bowl-2027">NFL Big Data Bowl 2027</a>. Public results contain aggregate analysis only.</p><p><a href="{{ '/projects/nfl-big-data-bowl/brief/' | relative_url }}">Research brief</a> · <a href="https://github.com/NolanMcD/NolanMcD.github.io/blob/main/docs/blanket-review.md">Comparison and next steps</a> · <a href="{{ '/projects/' | relative_url }}">All projects</a></p></footer>
+  <section class="blanket-next"><div><p class="blanket-eyebrow">Next in the notebook</p><h2>Review the evidence.<br>Then revisit prediction.</h2><p>The assignment and drill-phase packets are prepared. Independent source annotations remain pending. The next analysis should use validated responsibilities and comparable movement phases before reconsidering a combine-to-coverage forecast.</p></div><a class="blanket-button" href="https://github.com/NolanMcD/Noland/blob/main/docs/blanket.md">Reproduce the analysis ↗</a></section>
+  <footer class="blanket-footer"><p>Research by Nolan McDermott. Data: NFL / Next Gen Stats, <a href="https://www.kaggle.com/competitions/nfl-big-data-bowl-2027">NFL Big Data Bowl 2027</a>. Public results contain aggregate analysis only.</p><p><a href="{{ '/projects/nfl-big-data-bowl/brief/' | relative_url }}">Research brief</a> · <a href="https://github.com/NolanMcD/Noland/blob/main/docs/blanket-review.md">Comparison and next steps</a> · <a href="{{ '/projects/' | relative_url }}">All projects</a></p></footer>
 </div>
 <script type="application/json" id="blanket-results">{{ b | jsonify }}</script>
 <script src="{{ '/assets/js/blanket.js' | relative_url }}" defer></script>

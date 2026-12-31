@@ -82,11 +82,11 @@ def ridge_predict(train_x,train_y,test_x,penalty=1.):
     return target@beta
 
 
-def compare_model(players,feature):
+def compare_model(players,feature, *, use_cushion=True):
     """One fixed extra drill feature, evaluated on entirely unseen CBs."""
     p=players[players.reps>=10].dropna(subset=[feature]).copy()
     if len(p)<12:return {'players':len(p),'status':'Too few players for this comparison'}
-    baseline=['snap_cushion','forty','combine_height','combine_weight']
+    baseline=(['snap_cushion'] if use_cushion else []) + ['forty','combine_height','combine_weight']
     y=p.mean_separation.to_numpy()
     predictions={name:[] for name in ['context','context_plus_drill']}
     errors=[]
