@@ -1,5 +1,30 @@
 [
     {
+        "id":  "rss:letterboxd-review-1667853525",
+        "syncId":  "letterboxd-review-1667853525",
+        "title":  "300",
+        "year":  2006,
+        "rating":  3,
+        "review":  "It’s has a cool style and iconic lines but I got bored several times which a never a good sign in an action movie. Perfectly fine for the plane tho, it’s funny that is was basically tryouts for Game of Thrones.",
+        "wordCount":  41,
+        "publishedDate":  "2026-12-31",
+        "watchedDate":  "2026-12-30",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/300/",
+        "tmdbId":  "1271",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1663100599",
         "syncId":  "letterboxd-review-1663100599",
         "title":  "Mr. Irrelevant",
