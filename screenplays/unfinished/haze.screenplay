@@ -532,3 +532,69 @@ dialogue: Then who’s the woman?
 
 cue: Al
 dialogue: Alright, well, let’s go down there and find out.
+
+scene: EXT. VISTA VIEW HOTEL - DAY
+
+action: Early morning. Al and Ethan arrive at the Vista View Hotel.
+
+scene: INT. VISTA VIEW HOTEL - LOBBY - DAY
+
+action: Al and Ethan walk through the front doors. Every plant in the lobby is a cactus, from the little pots on the front desk to the tall ones by the elevators. They greet the manager at the desk. Al shows his badge.
+
+cue: Al
+dialogue: LIPD. We need to know what room this guest is staying in.
+
+action: He shows her a photo of Biggings.
+
+cue: Manager
+dialogue: I wasn’t on duty when he checked in, but let’s go check the tape.
+
+scene: INT. VISTA VIEW HOTEL - SECURITY OFFICE - DAY
+
+action: A neat, standard hotel security office. A bank of monitors shows feeds from around the hotel.
+
+action: The manager tries to log in. She types her password again. It still won’t let her in.
+
+action: Al and Ethan exchange a look.
+
+cue: Al
+dialogue: Can you recover any footage?
+
+cue: Manager
+dialogue: It all goes to the hard drive.
+
+cue: Al
+dialogue: Where’s the hard drive?
+
+cue: Manager
+dialogue: It’s right here.
+
+action: She reaches behind the desk. The hard drive is gone.
+
+cue: Manager
+dialogue: Oh, what the hell?
+
+cue: Ethan
+dialogue: Can you give us a second?
+
+action: Ethan steps out into the hallway. Al follows.
+
+scene: INT. VISTA VIEW HOTEL - HALLWAY - DAY
+
+action: Long, narrow green leaves spill over the rims of the pots in the hallway. Not a cactus among them.
+
+cue: Al
+dialogue: What are you doing?
+
+cue: Ethan
+dialogue: Something wasn’t right about this hallway. These plants don’t look like they’re supposed to be here.
+
+action: Ethan goes over to the plants and starts moving the pots around. He tips one over and a camera falls out.
+
+cue: Ethan
+dialogue: Uh-oh.
+
+action: Ethan picks up the camera and looks it over.
+
+cue: Ethan
+dialogue: This guy really planned this. He set up his own surveillance. Get CSU down here immediately.
