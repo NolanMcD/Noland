@@ -1,0 +1,732 @@
+{
+  "collected_at": "2027-01-01T20:34:43.672165+00:00",
+  "sources": {
+    "forecast": {
+      "id": "forecast",
+      "url": "https://api.weather.gov/gridpoints/MFL/110,50/forecast",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T19:41:30+00:00",
+      "availability": "available",
+      "reason": "",
+      "data": {
+        "issued_at": "2027-01-01T19:41:30+00:00",
+        "generated_at": "2027-01-01T19:57:23+00:00",
+        "period": {
+          "number": 1,
+          "name": "New Year's Day",
+          "startTime": "2027-01-01T14:00:00-05:00",
+          "endTime": "2027-01-01T18:00:00-05:00",
+          "isDaytime": true,
+          "temperature": 74,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "windSpeed": "13 mph",
+          "windDirection": "NE",
+          "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+          "shortForecast": "Sunny",
+          "detailedForecast": "Sunny, with a high near 74. Northeast wind around 13 mph."
+        },
+        "periods": [
+          {
+            "number": 1,
+            "name": "New Year's Day",
+            "startTime": "2027-01-01T14:00:00-05:00",
+            "endTime": "2027-01-01T18:00:00-05:00",
+            "isDaytime": true,
+            "temperature": 74,
+            "temperatureUnit": "F",
+            "temperatureTrend": null,
+            "probabilityOfPrecipitation": {
+              "unitCode": "wmoUnit:percent",
+              "value": 0
+            },
+            "windSpeed": "13 mph",
+            "windDirection": "NE",
+            "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+            "shortForecast": "Sunny",
+            "detailedForecast": "Sunny, with a high near 74. Northeast wind around 13 mph."
+          },
+          {
+            "number": 2,
+            "name": "Tonight",
+            "startTime": "2027-01-01T18:00:00-05:00",
+            "endTime": "2027-01-02T06:00:00-05:00",
+            "isDaytime": false,
+            "temperature": 59,
+            "temperatureUnit": "F",
+            "temperatureTrend": null,
+            "probabilityOfPrecipitation": {
+              "unitCode": "wmoUnit:percent",
+              "value": 0
+            },
+            "windSpeed": "12 mph",
+            "windDirection": "N",
+            "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+            "shortForecast": "Mostly Clear",
+            "detailedForecast": "Mostly clear, with a low around 59. North wind around 12 mph."
+          }
+        ]
+      },
+      "images": []
+    },
+    "observation": {
+      "id": "observation",
+      "url": "https://api.weather.gov/stations/KMIA/observations/latest",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T20:15:00+00:00",
+      "availability": "available",
+      "reason": "",
+      "data": {
+        "station": "Miami, Miami International Airport",
+        "condition": "Mostly Cloudy",
+        "temperature_f": 73,
+        "wind_mph": null
+      },
+      "images": []
+    },
+    "hourly": {
+      "id": "hourly",
+      "url": "https://api.weather.gov/gridpoints/MFL/110,50/forecast/hourly",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T19:41:30+00:00",
+      "availability": "available",
+      "reason": "",
+      "data": [
+        {
+          "number": 1,
+          "name": "",
+          "startTime": "2027-01-01T15:00:00-05:00",
+          "endTime": "2027-01-01T16:00:00-05:00",
+          "isDaytime": true,
+          "temperature": 72,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 13.88888888888889
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 59
+          },
+          "windSpeed": "13 mph",
+          "windDirection": "NE",
+          "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+          "shortForecast": "Sunny",
+          "detailedForecast": ""
+        },
+        {
+          "number": 2,
+          "name": "",
+          "startTime": "2027-01-01T16:00:00-05:00",
+          "endTime": "2027-01-01T17:00:00-05:00",
+          "isDaytime": true,
+          "temperature": 73,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 13.88888888888889
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 57
+          },
+          "windSpeed": "13 mph",
+          "windDirection": "NE",
+          "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+          "shortForecast": "Sunny",
+          "detailedForecast": ""
+        },
+        {
+          "number": 3,
+          "name": "",
+          "startTime": "2027-01-01T17:00:00-05:00",
+          "endTime": "2027-01-01T18:00:00-05:00",
+          "isDaytime": true,
+          "temperature": 71,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 13.88888888888889
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 61
+          },
+          "windSpeed": "12 mph",
+          "windDirection": "NE",
+          "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+          "shortForecast": "Sunny",
+          "detailedForecast": ""
+        },
+        {
+          "number": 4,
+          "name": "",
+          "startTime": "2027-01-01T18:00:00-05:00",
+          "endTime": "2027-01-01T19:00:00-05:00",
+          "isDaytime": false,
+          "temperature": 70,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 13.88888888888889
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 63
+          },
+          "windSpeed": "12 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": ""
+        },
+        {
+          "number": 5,
+          "name": "",
+          "startTime": "2027-01-01T19:00:00-05:00",
+          "endTime": "2027-01-01T20:00:00-05:00",
+          "isDaytime": false,
+          "temperature": 69,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 14.444444444444445
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 68
+          },
+          "windSpeed": "12 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": ""
+        },
+        {
+          "number": 6,
+          "name": "",
+          "startTime": "2027-01-01T20:00:00-05:00",
+          "endTime": "2027-01-01T21:00:00-05:00",
+          "isDaytime": false,
+          "temperature": 68,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 14.444444444444445
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 70
+          },
+          "windSpeed": "12 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": ""
+        },
+        {
+          "number": 7,
+          "name": "",
+          "startTime": "2027-01-01T21:00:00-05:00",
+          "endTime": "2027-01-01T22:00:00-05:00",
+          "isDaytime": false,
+          "temperature": 67,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 14.444444444444445
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 73
+          },
+          "windSpeed": "12 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": ""
+        },
+        {
+          "number": 8,
+          "name": "",
+          "startTime": "2027-01-01T22:00:00-05:00",
+          "endTime": "2027-01-01T23:00:00-05:00",
+          "isDaytime": false,
+          "temperature": 66,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 14.444444444444445
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 75
+          },
+          "windSpeed": "12 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": ""
+        },
+        {
+          "number": 9,
+          "name": "",
+          "startTime": "2027-01-01T23:00:00-05:00",
+          "endTime": "2027-01-02T00:00:00-05:00",
+          "isDaytime": false,
+          "temperature": 64,
+          "temperatureUnit": "F",
+          "temperatureTrend": null,
+          "probabilityOfPrecipitation": {
+            "unitCode": "wmoUnit:percent",
+            "value": 0
+          },
+          "dewpoint": {
+            "unitCode": "wmoUnit:degC",
+            "value": 13.333333333333334
+          },
+          "relativeHumidity": {
+            "unitCode": "wmoUnit:percent",
+            "value": 75
+          },
+          "windSpeed": "10 mph",
+          "windDirection": "N",
+          "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+          "shortForecast": "Mostly Clear",
+          "detailedForecast": ""
+        }
+      ],
+      "images": []
+    },
+    "alerts": {
+      "id": "alerts",
+      "url": "https://api.weather.gov/alerts/active?point=25.7617%2C-80.1918",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": null,
+      "availability": "available",
+      "reason": "",
+      "data": [],
+      "images": [],
+      "timestamp_note": "Live active-alert query retrieved at the stated time; each retained alert has its own issuance and expiration."
+    },
+    "coastal_alerts": {
+      "id": "coastal_alerts",
+      "url": "https://api.weather.gov/alerts/active?zone=AMZ630,AMZ651,FLZ173",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": null,
+      "availability": "available",
+      "reason": "",
+      "data": [],
+      "images": [],
+      "timestamp_note": "Live active-alert query retrieved at the stated time; each retained alert has its own issuance and expiration."
+    },
+    "marine": {
+      "id": "marine",
+      "url": "https://api.weather.gov/zones/forecast/AMZ630/forecast",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T14:41:00-05:00",
+      "availability": "available",
+      "reason": "",
+      "data": [
+        {
+          "number": 1,
+          "name": "Tonight",
+          "detailedForecast": "N winds 10 to 15 kt, diminishing to 5 to 10 kt after midnight. A moderate chop."
+        },
+        {
+          "number": 2,
+          "name": "Sat",
+          "detailedForecast": "N winds 5 to 10 kt. Light chop."
+        },
+        {
+          "number": 3,
+          "name": "Sat Night",
+          "detailedForecast": "N winds 5 to 10 kt. Light chop."
+        }
+      ],
+      "images": []
+    },
+    "beach": {
+      "id": "beach",
+      "url": "https://api.weather.gov/products/db6943df-2d49-4662-aa65-0723afc48ea6",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T19:21:00+00:00",
+      "availability": "available",
+      "reason": "",
+      "data": {
+        "text": "\n000\nFZUS52 KMFL 011921\nSRFMFL\n\nSurf Zone Forecast\nNational Weather Service Miami FL\n221 PM EST Fri Jan 1 2027\n\nFLZ168-020900-\nCoastal Palm Beach-\nIncluding the beaches of Palm Beach\n221 PM EST Fri Jan 1 2027\n\n.REST OF TODAY...\nRip Current Risk*...........Low. \nSurf Height.................1 to 2 feet. \nThunderstorm Potential**....None. \nWaterspout Risk**...........None. \nWater Temperature...........In the mid 70s. \nWeather.....................Sunny. \nHigh Temperature............In the lower 70s. \nWinds.......................North winds around 10 mph. \nTides...\n   Lake Worth Pier..........High at 03:00 PM EST. \nSunrise.....................7:08 AM. \nSunset......................5:38 PM.\n\n.SATURDAY...\nRip Current Risk*...........Low. \nSurf Height.................1 to 2 feet. \nThunderstorm Potential**....None. \nWaterspout Risk**...........None. \nWeather.....................Sunny. \nHigh Temperature............In the upper 60s. \nWinds.......................North winds around 5 mph.\nTides...\n   Lake Worth Pier..........Low at 10:06 AM EST.\n                            High at 03:57 PM EST. \nSunrise.....................7:09 AM. \nSunset......................5:39 PM.\n\n&&\n\nRip Current Risk Category\n* Low Risk - The risk for rip currents is low, however,\nlife-threatening rip currents often occur in the vicinity of groins,\njetties, reefs, and piers.\n* Moderate Risk - Life-threatening rip currents are possible in the\nsurf zone.\n* High Risk - Life-threatening rip currents are likely in the surf\nzone.\n\n** For thunderstorm, waterspout, and UV definitions see:\nhttps://www.weather.gov/beach/mfl\n\n$$\n\nFLZ172-020900-\nCoastal Broward-\nIncluding the beaches of Fort Lauderdale\n221 PM EST Fri Jan 1 2027\n\n.REST OF TODAY...\nRip Current Risk*...........Low. \nSurf Height.................1 to 2 feet. \nThunderstorm Potential**....None. \nWaterspout Risk**...........None. \nWater Temperature...........In the lower 70s. \nWeather.....................Sunny. \nHigh Temperature............In the lower 70s. \nWinds.......................Northeast winds around 10 mph. \nTides...\n   Miami Harbor Entrance....High at 03:29 PM EST. \nSunrise.....................7:07 AM. \nSunset......................5:40 PM.\n\n.SATURDAY...\nRip Current Risk*...........Low. \nSurf Height.................1 foot or less. \nThunderstorm Potential**....None. \nWaterspout Risk**...........None. \nWeather.....................Sunny. \nHigh Temperature............In the lower 70s. \nWinds.......................North winds 5 to 10 mph.\nTides...\n   Miami Harbor Entrance....Low at 10:13 AM EST.\n                            High at 04:26 PM EST. \nSunrise.....................7:07 AM. \nSunset......................5:41 PM.\n\n&&\n\nRip Current Risk Category\n* Low Risk - The risk for rip currents is low, however,\nlife-threatening rip currents often occur in the vicinity of groins,\njetties, reefs, and piers.\n* Moderate Risk - Life-threatening rip currents are possible in the\nsurf zone.\n* High Risk - Life-threatening rip currents are likely in the surf\nzone.\n\n** For thunderstorm, waterspout, and UV definitions see:\nhttps://www.weather.gov/beach/mfl\n\n$$\n\nFLZ173-020900-\nCoastal Miami-Dade-\nIncluding the beaches of Miami\n221 PM EST Fri Jan 1 2027\n\n.REST OF TODAY...\nRip Current Risk*...........Low. \nSurf Height.................1 to 2 feet. \nThunderstorm Potential**....None. \nWaterspout Risk**...........None. \nWater Temperature...........In the lower 70s. \nWeather.....................Sunny. \nHigh Temperature............In the lower 70s. \nWinds.......................Northeast winds around 10 mph. \nTides...\n   Miami Harbor Entrance....High at 03:29 PM EST. \nSunrise.....................7:07 AM. \nSunset......................5:40 PM.\n\n.SATURDAY...\nRip Current Risk*...........Low. \nSurf Height.................1 foot or less. \nThunderstorm Potential**....None. \nWaterspout Risk**...........None. \nWeather.....................Sunny. \nHigh Temperature............In the lower 70s. \nWinds.......................North winds 5 to 10 mph.\nTides...\n   Miami Harbor Entrance....Low at 10:13 AM EST.\n                            High at 04:26 PM EST. \nSunrise.....................7:07 AM. \nSunset......................5:41 PM.\n\n&&\n\nRip Current Risk Category\n* Low Risk - The risk for rip currents is low, however,\nlife-threatening rip currents often occur in the vicinity of groins,\njetties, reefs, and piers.\n* Moderate Risk - Life-threatening rip currents are possible in the\nsurf zone.\n* High Risk - Life-threatening rip currents are likely in the surf\nzone.\n\n** For thunderstorm, waterspout, and UV definitions see:\nhttps://www.weather.gov/beach/mfl\n\n$$\n\nFLZ069-020900-\nCoastal Collier-\nIncluding the beaches of Naples and Marco Island\n221 PM EST Fri Jan 1 2027\n\n.REST OF TODAY...\nRip Current Risk*...........Low. \nSurf Height.................1 foot or less. \nThunderstorm Potential**....None. \nWaterspout Risk**...........None. \nWeather.....................Sunny. \nHigh Temperature............In the lower 70s. \nWinds.......................North winds around 5 mph. \nTides...\n   North End of Naples Bay..Low at 01:41 PM EST. \nSunrise.....................7:14 AM. \nSunset......................5:46 PM.\n\n.SATURDAY...\nRip Current Risk*...........Low. \nSurf Height.................1 foot or less. \nThunderstorm Potential**....None. \nWaterspout Risk**...........None. \nWeather.....................Sunny. \nHigh Temperature............In the lower 70s. \nWinds.......................North winds 5 to 10 mph.\nTides...\n   North End of Naples Bay..High at 10:44 AM EST.\n                            Low at 02:39 PM EST. \nSunrise.....................7:14 AM. \nSunset......................5:47 PM.\n\n&&\n\nRip Current Risk Category\n* Low Risk - The risk for rip currents is low, however,\nlife-threatening rip currents often occur in the vicinity of groins,\njetties, reefs, and piers.\n* Moderate Risk - Life-threatening rip currents are possible in the\nsurf zone.\n* High Risk - Life-threatening rip currents are likely in the surf\nzone.\n\n** For thunderstorm, waterspout, and UV definitions see:\nhttps://www.weather.gov/beach/mfl\n\n\n$$\n\n"
+      },
+      "images": []
+    },
+    "discussion": {
+      "id": "discussion",
+      "url": "https://api.weather.gov/products/546e438b-6591-457a-81f8-53a743669506",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T19:07:00+00:00",
+      "availability": "available",
+      "reason": "",
+      "data": {
+        "text": "\n000\nFXUS62 KMFL 011907\nAFDMFL\n\nArea Forecast Discussion\nNational Weather Service Miami FL\n207 PM EST Fri Jan 1 2027\n\n...New SYNOPSIS, SHORT TERM...\n\n.KEY MESSAGES...\nUpdated at 122 PM EST Fri Jan 1 2027\n\n  - Swell from low pressure off the northeastern United States\n    could lead to deteriorating Atlantic marine and beach\n    conditions late weekend into next week.\n\n  - Rain chances increase along the east coast late Sunday \n    through Monday.\n\n&&\n\n.SYNOPSIS...\nIssued at 122 PM EST Fri Jan 1 2027\n\nThe upper-level pattern across the CONUS consists of a ridge\nacross the central part of the country with troughs along both\ncoasts. Embedded within the eastern CONUS trough are several\nshortwaves; the most notable are in the west-central Atlantic and\nover the Great Lakes region. Ridging can be found at the surface\ncentered along the Eastern Seaboard and Southeast, with a weak\npressure pattern over the central US. A local surface analysis\ndepicts a roughly 1026mb ridge centered over GA/AL/SC, with\nnortheasterly flow spreading across the Peninsula of Florida on\nthe east side of the high pressure. This flow regime typically\nestablishes a trough along the Gulf Stream SST front, and can be\nseen in the hand analyzed temperature and pressure fields. \n\nThe 12z MFL observed sounding, along with a few ACARS\ntemperature/vapor profiles shows a well mixed layer just off the\nsurface and below 850mb, with a thin moist layer at 850mb and\ndeep-layer dry air aloft. A strato-cu deck was observed over much\nof the southwest Atlantic, with clear skies to the west of the\nGulf Stream. It's likely that this thin cloud deck is simply a\nresult of parcel lifting in a mildly unstable low-level\nenvironment over the warm Atlantic waters. As of 18z, CU has begun\nto develop across south Florida as land areas destabilize and\nnortheasterly moisture transport is maximized.\n\n&&\n\n.SHORT TERM...\n(Rest of today through Saturday)\nIssued at 122 PM EST Fri Jan 1 2027\n\nThe thin cloud layer over south Florida should dissipate around\nsunset as land areas stabilize. Likewise, the transport of clouds\nin the Atlantic should take on a more north-south direction,\nhelping to keep any persistent cloudiness from moving ashore. \n\nAs the synoptic pattern shifts eastward through Saturday, deep\nlayer ridging will overspread the Southeast and the calmer center\nof surface high pressure will settle in overhead. The removal of\ncloud cover and increasing heights should allow temperatures to\nwarm into the low 70s on Saturday afternoon. Saturday morning and\nSunday morning should be a few degrees cooler than recent mornings\ndue to the more optimal radiational cooling setup across South\nFlorida. Expect overnight lows to range from the upper 40s across\nthe Lake region, up to the mid 50s along the east coast. \n\nAs the aforementioned Great Lakes shortwave moves off the\nNortheast/Mid-Atlantic coasts, it will initiate surface\ncyclogenesis in the more unstable Atlantic waters. As this frontal\nsystem strengthens and moves offshore and ridging builds in across\nthe Northeast, a frontal boundary will move through the Tennessee\nValley into the Southeast. This will present us with the next best\nchance of rain (at least for the east coast; and albeit small) as\nwe move through the late part of the weekend.\n\n&&\n\n.LONG TERM...\n(Saturday night through Thursday)\nIssued at 1224 AM EST Fri Jan 1 2027\n\nLarge scale high pressure will remain in firm control of the local \nweather through the rest of the weekend. A weakening backdoor cold \nfront is likely to push through on Sunday, which could spark some \nlight rain showers across SE Florida before the boundary washes out. \nThese showers would not be very impactful and rather just some low-\ntopped brief light to perhaps moderate rain. \n\nAs we move into next week, the backdoor front will continue to wash \nout on Monday, with guidance then continuing to show signs of a \ntrough amplifying over the Mountain West that could weaken the high \npressure over the Southeast US and allow for some moisture return \ninto South Florida for the mid-week period. There also is potential \nfor more elongated troughing to develop upstream of the weakening \nridge despite the deeper trough advecting off towards the northeast. \nThis has led to an increase in rain chances for the middle of next \nweek, but rainfall accumulation potential remains uncertain. \nRegardless, rain chances will rise back to the 30-50% range for the \nmiddle of next week.\n\nHigh temperatures will continue a slight warming trend with the \nentire region reaching the upper 70s early next week. Overnight lows \nwill also warm back up a bit into the 60s through at least the \nmiddle of the week.\n\n&&\n\n.AVIATION...\n(18Z TAFS)\nIssued at 1222 PM EST Fri Jan 1 2027\n\nVFR will prevail at all terminals through the TAF. NNE winds may\nbriefly back to NWrly at APF this afternoon, otherwise NNE should\nprevail through the remainder of the daytime hours for east coast\nterminals. Overnight, winds should back to the NNW down the east\ncoast, and return to NE at APF.\n\n&&\n\n.MARINE...\nIssued at 1224 AM EST Fri Jan 1 2027\n\nA moderate to fresh breeze this afternoon will continue decreasing \nto a gentle to moderate breeze this weekend. Dry conditions are \nexpected today and the first half of the weekend. Showers and \nscattered storms are expected in the Atlantic waters by the \nafternoon on Sunday. Seas 3-5 feet this afternoon will subside to 2-\n4 feet over the weekend. Gulf seas are expected at 1-3 feet today \nthrough the weekend.\n\n&&\n\n.BEACHES...\nIssued at 1224 AM EST Fri Jan 1 2027\n\nA moderate rip risk is forecast this weekend, as onshore flow\nkeeps the threat slightly elevated.\n\n&&\n\n.PRELIMINARY POINT TEMPS/POPS...\nMiami            56  72  54  72 /   0   0   0   0 \nWest Kendall     55  72  54  72 /   0   0   0   0 \nOpa-Locka        56  72  54  73 /   0   0   0   0 \nHomestead        55  73  55  73 /   0   0   0   0 \nFort Lauderdale  56  71  54  72 /   0   0   0   0 \nN Ft Lauderdale  55  71  53  72 /   0   0   0  10 \nPembroke Pines   55  73  53  73 /   0   0   0   0 \nWest Palm Beach  55  69  53  71 /   0   0   0  20 \nBoca Raton       55  70  53  72 /   0   0   0  10 \nNaples           50  70  49  73 /   0   0   0   0 \n\n&&\n\n.MFL WATCHES/WARNINGS/ADVISORIES...\nFL...None.\nAM...None.\nGM...None.\n&&\n\n$$\n\nSHORT TERM...Harrigan\nLONG TERM....Redman\nAVIATION...Harrigan\n"
+      },
+      "images": []
+    },
+    "nhc": {
+      "id": "nhc",
+      "url": "https://www.nhc.noaa.gov/xml/TWOAT.xml",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": null,
+      "availability": "unavailable",
+      "reason": "NHC outlook issuance is too old",
+      "data": null,
+      "images": []
+    },
+    "mcnoldy": {
+      "id": "mcnoldy",
+      "url": "https://bmcnoldy.earth.miami.edu/radar/kamx/",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": null,
+      "availability": "link-only",
+      "reason": "Original image reuse has not been authorized; official KAMX imagery is used instead.",
+      "data": null,
+      "images": []
+    },
+    "satellite": {
+      "id": "satellite",
+      "url": "https://www.star.nesdis.noaa.gov/GOES/sector_band.php?sat=G16&sector=se&band=GEOCOLOR&length=12",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T20:26:00+00:00",
+      "availability": "available",
+      "reason": "",
+      "data": {
+        "satellite": "GOES-19"
+      },
+      "images": [
+        {
+          "filename": "satellite-2016-5c72d82b06.jpg",
+          "source_url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/se/GEOCOLOR/20270012016_GOES19-ABI-se-GEOCOLOR-1200x1200.jpg",
+          "observed_at": "2027-01-01T20:16:00+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "CIRA/NOAA · GOES-19 Southeast GeoColor",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "5c72d82b06e96f2ce18a177e040e80f85dd661ed1e4a5d9072f867635c2800d1",
+          "last_modified": "Fri, 01 Jan 2027 20:21:22 GMT"
+        },
+        {
+          "filename": "satellite-2021-c79cf36e2a.jpg",
+          "source_url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/se/GEOCOLOR/20270012021_GOES19-ABI-se-GEOCOLOR-1200x1200.jpg",
+          "observed_at": "2027-01-01T20:21:00+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "CIRA/NOAA · GOES-19 Southeast GeoColor",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "c79cf36e2a907d0014311cda6c68128f6cada19d3d1e159ed555aa24281201ef",
+          "last_modified": "Fri, 01 Jan 2027 20:26:31 GMT"
+        },
+        {
+          "filename": "satellite-2026-dce89418ad.jpg",
+          "source_url": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/se/GEOCOLOR/20270012026_GOES19-ABI-se-GEOCOLOR-1200x1200.jpg",
+          "observed_at": "2027-01-01T20:26:00+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "CIRA/NOAA · GOES-19 Southeast GeoColor",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "dce89418adb17d3c2d6739362273cc0e773f926e050a7fb325d859543b8b01fa",
+          "last_modified": "Fri, 01 Jan 2027 20:31:43 GMT"
+        }
+      ]
+    },
+    "regional_radar": {
+      "id": "regional_radar",
+      "url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T20:32:14+00:00",
+      "availability": "available",
+      "reason": "",
+      "data": {
+        "echo_regions": []
+      },
+      "images": [
+        {
+          "filename": "regional_radar-2006.png",
+          "source_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&version=1.1.1&request=GetMap&layers=conus_bref_qcd&srs=EPSG%3A3857&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A06%3A03Z",
+          "observed_at": "2027-01-01T20:06:03+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "NOAA/NWS radar and map reference · Composed by Noland; timestamp and original legend retained",
+          "width": 1000,
+          "height": 800,
+          "sha256": "14c4ef1fc4ad61f57c165e8555588f54cb30ce434b72a7dd027222454bf45e42",
+          "last_modified": null,
+          "original_image": {
+            "filename": "regional_radar-raw-2006-4a2a3464a3.png",
+            "source_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&version=1.1.1&request=GetMap&layers=conus_bref_qcd&srs=EPSG%3A3857&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A06%3A03Z",
+            "observed_at": "2027-01-01T20:06:03+00:00",
+            "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+            "credit": "NOAA/NWS radar",
+            "width": 1000,
+            "height": 650,
+            "sha256": "4a2a3464a3ec0ff1d73afd81c2f1fe0cc7dd0bc5734a8930e988c367ea308f3c",
+            "last_modified": null
+          },
+          "basemap_url": "https://mapservices.weather.noaa.gov/static/rest/services/nws_reference_maps/nws_reference_map/MapServer/export?f=image&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&bboxSR=3857&imageSR=3857&size=1000%2C650&format=png32&transparent=true&layers=show%3A3",
+          "legend_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&request=GetLegendGraphic&version=1.3.0&format=image%2Fpng&layer=conus_bref_qcd&width=500&height=30",
+          "bounds_epsg3857": [
+            -9406171.793078564,
+            2736401.414433824,
+            -8453259.39284949,
+            3355794.4745827215
+          ],
+          "center": [
+            -80.217,
+            26.379
+          ],
+          "zoom": 7.36
+        },
+        {
+          "filename": "regional_radar-2019.png",
+          "source_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&version=1.1.1&request=GetMap&layers=conus_bref_qcd&srs=EPSG%3A3857&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A19%3A49Z",
+          "observed_at": "2027-01-01T20:19:49+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "NOAA/NWS radar and map reference · Composed by Noland; timestamp and original legend retained",
+          "width": 1000,
+          "height": 800,
+          "sha256": "0818e1184b89ba212264a056a67cbfe679df51e40b59d645bcc3fb9c884b1a86",
+          "last_modified": null,
+          "original_image": {
+            "filename": "regional_radar-raw-2019-4a2a3464a3.png",
+            "source_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&version=1.1.1&request=GetMap&layers=conus_bref_qcd&srs=EPSG%3A3857&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A19%3A49Z",
+            "observed_at": "2027-01-01T20:19:49+00:00",
+            "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+            "credit": "NOAA/NWS radar",
+            "width": 1000,
+            "height": 650,
+            "sha256": "4a2a3464a3ec0ff1d73afd81c2f1fe0cc7dd0bc5734a8930e988c367ea308f3c",
+            "last_modified": null
+          },
+          "basemap_url": "https://mapservices.weather.noaa.gov/static/rest/services/nws_reference_maps/nws_reference_map/MapServer/export?f=image&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&bboxSR=3857&imageSR=3857&size=1000%2C650&format=png32&transparent=true&layers=show%3A3",
+          "legend_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&request=GetLegendGraphic&version=1.3.0&format=image%2Fpng&layer=conus_bref_qcd&width=500&height=30",
+          "bounds_epsg3857": [
+            -9406171.793078564,
+            2736401.414433824,
+            -8453259.39284949,
+            3355794.4745827215
+          ],
+          "center": [
+            -80.217,
+            26.379
+          ],
+          "zoom": 7.36
+        },
+        {
+          "filename": "regional_radar-2032.png",
+          "source_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&version=1.1.1&request=GetMap&layers=conus_bref_qcd&srs=EPSG%3A3857&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A32%3A14Z",
+          "observed_at": "2027-01-01T20:32:14+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "NOAA/NWS radar and map reference · Composed by Noland; timestamp and original legend retained",
+          "width": 1000,
+          "height": 800,
+          "sha256": "fcabb59e2ef44decd0bd1615bc8e14d3e914e2220d53bd4ef61b198f36b496ed",
+          "last_modified": null,
+          "original_image": {
+            "filename": "regional_radar-raw-2032-e02df5313b.png",
+            "source_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&version=1.1.1&request=GetMap&layers=conus_bref_qcd&srs=EPSG%3A3857&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A32%3A14Z",
+            "observed_at": "2027-01-01T20:32:14+00:00",
+            "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+            "credit": "NOAA/NWS radar",
+            "width": 1000,
+            "height": 650,
+            "sha256": "e02df5313b2655b56c6654fb63097600620e0903dcefe4fa4b5c2ebbfd5ca9a6",
+            "last_modified": null
+          },
+          "basemap_url": "https://mapservices.weather.noaa.gov/static/rest/services/nws_reference_maps/nws_reference_map/MapServer/export?f=image&bbox=-9406171.793078564%2C2736401.414433824%2C-8453259.39284949%2C3355794.4745827215&bboxSR=3857&imageSR=3857&size=1000%2C650&format=png32&transparent=true&layers=show%3A3",
+          "legend_url": "https://opengeo.ncep.noaa.gov/geoserver/conus/conus_bref_qcd/ows?service=WMS&request=GetLegendGraphic&version=1.3.0&format=image%2Fpng&layer=conus_bref_qcd&width=500&height=30",
+          "bounds_epsg3857": [
+            -9406171.793078564,
+            2736401.414433824,
+            -8453259.39284949,
+            3355794.4745827215
+          ],
+          "center": [
+            -80.217,
+            26.379
+          ],
+          "zoom": 7.36
+        }
+      ]
+    },
+    "local_radar": {
+      "id": "local_radar",
+      "url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows",
+      "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+      "issued_at": "2027-01-01T20:30:11+00:00",
+      "availability": "available",
+      "reason": "",
+      "data": {
+        "echo_regions": [
+          "southwest of Miami"
+        ]
+      },
+      "images": [
+        {
+          "filename": "local_radar-2008.png",
+          "source_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&version=1.1.1&request=GetMap&layers=kamx_sr_bref&srs=EPSG%3A3857&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A08%3A15Z",
+          "observed_at": "2027-01-01T20:08:15+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "NOAA/NWS radar and map reference · Composed by Noland; timestamp and original legend retained",
+          "width": 1000,
+          "height": 800,
+          "sha256": "cc1f5f161efa1d878e75fca1c75b96020d7b3d2290da225406dd5328de500ca5",
+          "last_modified": null,
+          "original_image": {
+            "filename": "local_radar-raw-2008-6c27d29ff5.png",
+            "source_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&version=1.1.1&request=GetMap&layers=kamx_sr_bref&srs=EPSG%3A3857&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A08%3A15Z",
+            "observed_at": "2027-01-01T20:08:15+00:00",
+            "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+            "credit": "NOAA/NWS radar",
+            "width": 1000,
+            "height": 650,
+            "sha256": "6c27d29ff5bbe2a9843a07c30a1a2a334764c765bf33a48a0c741eca62f63cc9",
+            "last_modified": null
+          },
+          "basemap_url": "https://mapservices.weather.noaa.gov/static/rest/services/nws_reference_maps/nws_reference_map/MapServer/export?f=image&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&bboxSR=3857&imageSR=3857&size=1000%2C650&format=png32&transparent=true&layers=show%3A3",
+          "legend_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&request=GetLegendGraphic&version=1.3.0&format=image%2Fpng&layer=kamx_sr_bref&width=500&height=30",
+          "bounds_epsg3857": [
+            -9079784.39836639,
+            2870228.1417467548,
+            -8774036.285225684,
+            3068964.4152882127
+          ],
+          "center": [
+            -80.1918,
+            25.7617
+          ],
+          "zoom": 9.0
+        },
+        {
+          "filename": "local_radar-2021.png",
+          "source_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&version=1.1.1&request=GetMap&layers=kamx_sr_bref&srs=EPSG%3A3857&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A21%3A35Z",
+          "observed_at": "2027-01-01T20:21:35+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "NOAA/NWS radar and map reference · Composed by Noland; timestamp and original legend retained",
+          "width": 1000,
+          "height": 800,
+          "sha256": "089d70ac911541c6524fa1d212b1352caadc6708323a2fa95ab84af417f3eeea",
+          "last_modified": null,
+          "original_image": {
+            "filename": "local_radar-raw-2021-59daac1571.png",
+            "source_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&version=1.1.1&request=GetMap&layers=kamx_sr_bref&srs=EPSG%3A3857&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A21%3A35Z",
+            "observed_at": "2027-01-01T20:21:35+00:00",
+            "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+            "credit": "NOAA/NWS radar",
+            "width": 1000,
+            "height": 650,
+            "sha256": "59daac15710f122dfd2f3694a8915ad25e5919e8d2af0d94801d9d58e81e755c",
+            "last_modified": null
+          },
+          "basemap_url": "https://mapservices.weather.noaa.gov/static/rest/services/nws_reference_maps/nws_reference_map/MapServer/export?f=image&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&bboxSR=3857&imageSR=3857&size=1000%2C650&format=png32&transparent=true&layers=show%3A3",
+          "legend_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&request=GetLegendGraphic&version=1.3.0&format=image%2Fpng&layer=kamx_sr_bref&width=500&height=30",
+          "bounds_epsg3857": [
+            -9079784.39836639,
+            2870228.1417467548,
+            -8774036.285225684,
+            3068964.4152882127
+          ],
+          "center": [
+            -80.1918,
+            25.7617
+          ],
+          "zoom": 9.0
+        },
+        {
+          "filename": "local_radar-2030.png",
+          "source_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&version=1.1.1&request=GetMap&layers=kamx_sr_bref&srs=EPSG%3A3857&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A30%3A11Z",
+          "observed_at": "2027-01-01T20:30:11+00:00",
+          "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+          "credit": "NOAA/NWS radar and map reference · Composed by Noland; timestamp and original legend retained",
+          "width": 1000,
+          "height": 800,
+          "sha256": "447646c97b05877292797e019c08512212e76e4744cdc9f489f035f5ace0ac7a",
+          "last_modified": null,
+          "original_image": {
+            "filename": "local_radar-raw-2030-4f75d0c9ea.png",
+            "source_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&version=1.1.1&request=GetMap&layers=kamx_sr_bref&srs=EPSG%3A3857&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&width=1000&height=650&format=image%2Fpng&transparent=true&time=2027-01-01T20%3A30%3A11Z",
+            "observed_at": "2027-01-01T20:30:11+00:00",
+            "retrieved_at": "2027-01-01T20:34:43.672165+00:00",
+            "credit": "NOAA/NWS radar",
+            "width": 1000,
+            "height": 650,
+            "sha256": "4f75d0c9ea66dac813689e1683a9ff2fcd65bc5862253485908ea79a5375a845",
+            "last_modified": null
+          },
+          "basemap_url": "https://mapservices.weather.noaa.gov/static/rest/services/nws_reference_maps/nws_reference_map/MapServer/export?f=image&bbox=-9079784.39836639%2C2870228.1417467548%2C-8774036.285225684%2C3068964.4152882127&bboxSR=3857&imageSR=3857&size=1000%2C650&format=png32&transparent=true&layers=show%3A3",
+          "legend_url": "https://opengeo.ncep.noaa.gov/geoserver/kamx/ows?service=WMS&request=GetLegendGraphic&version=1.3.0&format=image%2Fpng&layer=kamx_sr_bref&width=500&height=30",
+          "bounds_epsg3857": [
+            -9079784.39836639,
+            2870228.1417467548,
+            -8774036.285225684,
+            3068964.4152882127
+          ],
+          "center": [
+            -80.1918,
+            25.7617
+          ],
+          "zoom": 9.0
+        }
+      ]
+    },
+    "tropical_tidbits": {
+      "id": "tropical_tidbits",
+      "url": "https://www.tropicaltidbits.com/",
+      "retrieved_at": null,
+      "issued_at": null,
+      "availability": "not-used",
+      "reason": "No current tropical context requiring this supplementary source, or the NHC input is unavailable.",
+      "data": null,
+      "images": []
+    }
+  }
+}
